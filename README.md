@@ -86,10 +86,11 @@ You can put that in your own theme or head-items extension, or skip the listener
 
 ```sh
 composer require ernestdefoe/advanced-cookie-consent
+php flarum extension:enable ernestdefoe-advanced-cookie-consent
 php flarum cache:clear
 ```
 
-Then open **Admin → Advanced Cookie Consent** to set your text, categories and scripts.
+You can also enable it in the admin panel instead of with the command. Then open **Admin → Advanced Cookie Consent** to set your text, categories and scripts.
 
 ## Support
 
